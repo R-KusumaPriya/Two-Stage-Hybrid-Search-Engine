@@ -1,0 +1,10 @@
+services:
+  search-api:
+    build: .
+    ports:
+      - "8000:8000"
+    # Bind-mount data/ if you want the container to use indexes you built
+    # locally (e.g. from real MS MARCO) instead of the synthetic demo
+    # baked into the image at build time:
+    # volumes:
+    #   - ./data:/app/data

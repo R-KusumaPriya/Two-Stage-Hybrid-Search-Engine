@@ -1,0 +1,30 @@
+[
+  {
+    "config": "bm25_only",
+    "n_queries": 6,
+    "ndcg@10_mean": 1.0,
+    "latency_p50_ms": 0.19,
+    "latency_p95_ms": 14.54
+  },
+  {
+    "config": "dense_only",
+    "n_queries": 6,
+    "ndcg@10_mean": 1.0,
+    "latency_p50_ms": 263.61,
+    "latency_p95_ms": 638.29
+  },
+  {
+    "config": "rrf_fused",
+    "n_queries": 6,
+    "ndcg@10_mean": 1.0,
+    "latency_p50_ms": 343.9,
+    "latency_p95_ms": 658.31
+  },
+  {
+    "config": "rrf_plus_cross_encoder",
+    "n_queries": 6,
+    "ndcg@10_mean": 1.0,
+    "latency_p50_ms": 881.27,
+    "latency_p95_ms": 1307.67
+  }
+]

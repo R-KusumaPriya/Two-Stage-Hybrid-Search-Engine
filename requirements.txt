@@ -1,0 +1,32 @@
+# Core retrieval
+rank_bm25==0.2.2
+lancedb==0.13.0
+sentence-transformers==3.2.1
+
+# API
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+
+# Evaluation / data
+scikit-learn==1.5.2     # only used by the offline fallbacks in common/*_lite.py;
+                          # harmless to leave installed even once you have the real libs
+numpy<2
+datasets==3.1.0          # only needed for data/prepare_corpus.py's load_msmarco() path
+
+# Dev / testing
+pytest==8.3.3
+
+# --- Notes ---
+# This project was originally built and verified in a network-isolated
+# sandbox, where none of the above could be installed. Every module that
+# depends on one of these tries the real import first and only falls back
+# to a dependency-free stand-in (common/bm25_lite.py, embedding_lite.py,
+# cross_encoder_lite.py, vector_store_lite.py) if the import fails -- see
+# README.md's "Honest limitations" section for exactly what that means and
+# which results were produced by which path.
+#
+# Installing everything above (`pip install -r requirements.txt`) makes
+# every module use the real library automatically -- no code changes
+# needed, and the *_lite.py fallback files become simply unused dead code
+# you're free to delete.

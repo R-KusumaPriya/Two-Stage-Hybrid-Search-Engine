@@ -1,0 +1,6 @@
+{"query_id": "q_python", "text": "What is the Python programming language known for?"}
+{"query_id": "q_search", "text": "How do information retrieval systems rank documents?"}
+{"query_id": "q_embeddings", "text": "What are dense vector embeddings used for?"}
+{"query_id": "q_docker", "text": "What problem does Docker solve for deploying applications?"}
+{"query_id": "q_databases", "text": "What guarantees do relational databases provide?"}
+{"query_id": "q_networking", "text": "How does TCP ensure reliable delivery of data?"}
