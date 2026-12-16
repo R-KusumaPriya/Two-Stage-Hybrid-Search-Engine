@@ -95,7 +95,7 @@ moving to the next — not written speculatively:
 
 **33/33 tests pass.** Run them yourself: `for f in tests/test_*.py; do python3 "$f"; done`
 
-## Honest limitations — read this before putting numbers on a resume
+## Honest limitations
 
 This project was developed in a network-isolated sandbox that couldn't
 `pip install` `rank_bm25`, `lancedb`, `sentence-transformers`, `fastapi`,
@@ -126,7 +126,7 @@ resume-worthy as-is (ceiling effect on toy data); re-run `bash
 scripts/run_all.sh msmarco` on a machine with internet to get real
 numbers before quoting any NDCG figure.
 
-## Design decisions worth knowing (for an interview)
+## Design decisions 
 
 - **RRF over score normalization**: BM25 and cosine similarity live on incompatible scales; converting to rank sidesteps that instead of a fragile per-query min-max normalization.
 - **Cross-encoder only on top-50**: it's O(k) forward passes (joint attention means no precomputation is possible), so it only ever touches the fused shortlist, never the full corpus — this is the entire reason for the two-stage design.
